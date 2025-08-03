@@ -23,7 +23,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-    title: "RWS Workshop - Store",
+    title: "Repuestos Jeep Perú ",
 };
 
 export default function RootLayout({

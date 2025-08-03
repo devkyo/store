@@ -7,7 +7,7 @@ export const generateMessage = () => {
 
     let orderProducts = [];
     for (let item of cart) {
-        orderProducts.push(`${item.quantity}x ${item.product.name}`);
+        orderProducts.push(`${item.quantity}x ${item.product.name}- cod: ${item.product.codigo1}`);
     }
 
     return `**Información de comprador**

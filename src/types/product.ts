@@ -1,7 +1,7 @@
 import { Config } from './config';
 
 export interface Category {
-    id: string;
+    id: number;
     name: string;
     image: string;
 }
@@ -14,6 +14,7 @@ export interface Product {
     image: string;
     category: string;
     price: number;
+    codigo1: string;
 }
 
 export type ProductContexType = {

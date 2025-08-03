@@ -5,8 +5,8 @@ export const Logo = () => {
     return (
         <div className="text-xl">
             {/* <img src="images/rws-black.png" alt="" className="w-[120px] dark:hidden" /> */}
-            <img src={config?.logotipo} alt="" className="w-[120px] dark:hidden" />
-            <img src="images/rws-white.png" alt="" className="w-[120px] hidden dark:block" />
+            <img src="images/repuestos-jeep.png" alt="" className="w-[120px] dark:hidden" />
+            <img src="images/repuestos-jeep-white.png" alt="" className="w-[120px] hidden dark:block" />
         </div>
     );
 };

@@ -11,8 +11,8 @@ const Page = () => {
     return (
         <div className="w-full max-w-5xl mx-auto">
             <Header />
-            <div className="mx-3 mb-2 rounded-md overflow-hidden">
-                <img src={config?.banner} alt="" className="w-full h-full object-cover" />
+            <div className="w-full mb-2 rounded-md overflow-hidden h-[350px]">
+                <img src={config?.banner} alt="" className="w-full h-full object-cover object-center" />
             </div>
 
             <div className="mx-3">
@@ -21,7 +21,7 @@ const Page = () => {
                 </Suspense>
             </div>
             <Footer />
-        </div>
+        </div >
     );
 };
 

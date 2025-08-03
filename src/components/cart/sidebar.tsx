@@ -28,7 +28,7 @@ export const CartSidebar = () => {
     return (
         <Sheet>
             <SheetTrigger asChild>
-                <Button className="relative">
+                <Button className="relative bg-[#43512E] hover:bg-[#303b20] dark:bg-white">
                     <ShoppingBasketIcon className="mr-1" />
                     <p>Carrito</p>
                     {cart.length > 0 && (
